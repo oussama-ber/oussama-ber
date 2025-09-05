@@ -6,7 +6,7 @@
 <a href="https://www.linkedin.com/in/oussema-benrejab/">
   <img align="left" width="26px" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png"  />
 </a>
-<a href="mailto:oussemabenrejab@gmail.com">
+<a href="mailto:oussema.benrejab@gmail.com">
   <img align="left" width="26px" src="https://cdn.simpleicons.org/gmail" />
 </a>
 </br>
